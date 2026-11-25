@@ -1,0 +1,5 @@
+Le réglage fantôme : Une personne peut croire que depthZeroToOne change le sens de profondeur transmis au rendu. En réalité, il n'est jamais lu par le backend ou l'application, donc modifier ce champ ne produit aucun effet.
+
+La lecture cachée : Si un menu pose openXrLoaderPath, sa valeur peut sembler utilisée. Pourtant, le backend lit directement la variable NK_XR_OPENXR_LOADER, donc le menu ne commande pas réellement le chemin chargé.
+
+Le menu : Une personne casque sur la tête pourrait changer cinq réglages, ceux classés MENU : renderScale, halfRate, submitDepthLayer, listExtensions et displayHz. Il faudrait retirer ou corriger les réglages FANTOME et CONSTANTE, faire passer les réglages CACHE par le champ central plutôt que par une lecture directe, puis conserver dans le menu seulement les réglages dont les valeurs sont réellement utilisées.

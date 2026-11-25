@@ -1,0 +1,5 @@
+Ce qui varie : Si l'instant venait de l'horloge, les différences de démarrage, les variations de cadence et les décalages nanoseconde feraient changer les instants enregistrés d'une exécution à l'autre.
+
+Le remède : Le test utilise une pose scriptée pour chaque image et une horloge calculée comme t fois la période. Il ne lit donc jamais l'heure du système ni une entrée extérieure.
+
+La preuve : On lance exactement le même test sur deux backends avec les mêmes paramètres. Si leurs sorties sont identiques octet par octet, les positions des yeux et les instants calculés coïncident sans être brouillés par l'heure réelle.

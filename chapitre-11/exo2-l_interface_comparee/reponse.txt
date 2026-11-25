@@ -1,0 +1,5 @@
+Le défaut neutre : Une application écrite pour le casque utilise l'interface commune. Les méthodes casque supplémentaires rendent des valeurs neutres ou acceptent les opérations sans effet, ce qui permet au simulateur d'offrir un corps neutre pour conserver la compatibilité.
+
+Les crochets de test : DebugSetHead pose directement la tête du simulateur et DebugPushSample injecte un échantillon suivi et daté. Ces crochets automatisent des scénarios sans fenêtre; ils ne correspondent pas à des capacités matérielles que le vrai casque pourrait exposer.
+
+L'image : GetVulkanRequirements, GetVulkanPhysicalDevice, BindVulkan, CreateHmdSwapchains, SubmitEyes et GetVisibilityMask touchent la carte graphique ou les images du casque. Le simulateur n'en a pas besoin parce qu'il utilise directement l'affichage du bureau et ne demande pas au runtime de casque les swapchains ni une liaison Vulkan dédiée.
