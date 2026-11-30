@@ -1,0 +1,8 @@
+La moyenne :
+La moyenne vaut 10650 microsecondes, sous le budget de 11100. Un rapport qui ne donnerait que la moyenne conclurait que la série reste correcte, alors qu'il cacherait six images hors budget dont le maximum atteint 14800 microsecondes.
+
+Réparties ou groupées :
+La plus longue série hors budget dure cinq images, de l'image 15 à l'image 19. Elles sont donc groupées plutôt que réparties uniformément.
+
+Une cause possible :
+Une compilation de shaders, une collecte, un chargement de ressources ou un pic d'activité du processeur a pu provoquer les images longues regroupées de la série.

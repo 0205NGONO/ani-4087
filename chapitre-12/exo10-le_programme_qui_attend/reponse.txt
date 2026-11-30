@@ -1,0 +1,8 @@
+Première mesure :
+Avec une médiane d'intervalle de 16666 microsecondes, la cadence vaut 60 images par seconde. Les médianes GPU de 2100 et CPU de 2600 sont faibles devant le budget, donc la série attend principalement sur la synchronisation verticale.
+
+Seconde mesure :
+Après le verrou de cadence coupé, l'intervalle médian tombe à 2750 microsecondes et la cadence monte à 363 images par seconde. Les temps GPU et CPU restent presque identiques à ceux de la première série.
+
+L'optimiseur pressé :
+Il aurait conclu que la première série est limitée par la carte ou le processeur, puis aurait essayé de réduire les temps GPU ou CPU. Rien n'aurait changé la cadence tant que le programme attendait sur VSync : l'intervalle vient du verrou, pas du travail de rendu.

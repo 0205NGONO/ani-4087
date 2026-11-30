@@ -1,0 +1,8 @@
+Le classement :
+post_traitement est le poste le plus cher avec 1140 microsecondes, puis ombres avec 410, textures avec 230, brouillard avec 30, et instanciation avec -1220. Le total des coûts vaut 590 microsecondes et le reste vaut 5530 microsecondes.
+
+La surprise :
+Le coût négatif d'instanciation signifie que couper ce poste fait perdre 1220 microsecondes au lieu d'en rendre : la scène mesurée va moins vite avec l'instanciation coupée que quand elle est active.
+
+Ce qui dépend des pixels :
+Le coût du post_traitement grossirait si la résolution montait, car il dépend surtout du nombre de pixels parcourus. Les ombres suivent davantage les objets dessinés, comme l'instanciation, même si l'effet exact dépend de la scène.
