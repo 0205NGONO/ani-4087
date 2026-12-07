@@ -1,0 +1,11 @@
+Le moment d'arrêt :
+Il fallait arrêter à 150 secondes, au premier signe observé : le silence. La pâleur à 190 secondes survient 40 secondes plus tard. En continuant jusqu'à la fin prévue à 300 secondes, on aurait exposé la personne 150 secondes de plus après le premier signe.
+
+La cause probable :
+La séquence à risque élevé est groupée : 15 secondes d'accélération forte de 60 à 75, puis 35 secondes de rotation très forte de 75 à 110, soit 50 secondes de conflit sans pause. Elle est suivie de 40 secondes de mouvement constant, à risque faible, avant le silence à 150. Ce décalage soutient l'hypothèse d'un inconfort accumulé plutôt que d'un effet immédiat du mouvement présent au moment du signe, sans prouver la cause. La rotation de 170 à 230 arrive après le premier signe et ne justifie jamais de poursuivre l'essai.
+
+Les trois questions :
+1. À quel instant as-tu commencé à ressentir quelque chose, et que faisais-tu juste avant ?
+2. Qu'as-tu ressenti exactement dans ton corps ?
+3. Quel moment ou quel mouvement t'a semblé le plus difficile ?
+La première question est la plus exploitable : elle situe le début du ressenti et permet de le rapprocher des 40 secondes de mouvement constant et des 50 secondes à risque élevé qui les précèdent.

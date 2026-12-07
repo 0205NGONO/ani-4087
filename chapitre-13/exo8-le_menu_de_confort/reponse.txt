@@ -1,0 +1,11 @@
+Mes libellés :
+Déplacement : choisir entre apparaître directement à destination ou avancer jusqu'à elle.
+Rotation : choisir de tourner progressivement ou par petits pas, puis régler l'ampleur d'un petit pas.
+Vision sur les côtés : choisir si les bords de l'image s'assombrissent pour réduire la sensation de mouvement, et à quel point.
+Vitesse : choisir à quelle vitesse on avance.
+
+Le lecteur :
+Je ne peux pas rapporter honnêtement ce qu'une personne débutante a compris : aucun essai de lecture par une personne extérieure n'a eu lieu. Il faut lui faire lire ces quatre libellés sans explication supplémentaire, noter sa reformulation, puis remplacer ce paragraphe par son retour réel.
+
+Pourquoi avant :
+Le menu se règle avant l'entrée pour choisir le confort avant que le mouvement puisse gêner la personne. Dans l'exemple, « intense » et la vitesse 6000 sont refusés : le programme garde le vignettage modéré et la vitesse 2500 plutôt que d'appliquer des valeurs non prévues. Ces réglages prudents sont donc actifs dès la première image.

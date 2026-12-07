@@ -1,0 +1,8 @@
+Les classements :
+awa classe continu devant melange et sauts (8, 6, 5); bello préfère sauts (9), puis melange (6), puis continu (3); chen préfère sauts (8), melange (7), puis continu (4). Sauts arrive premier chez deux personnes, continu chez une, et aucune configuration n'est première partout. Les moyennes confirment l'écart : sauts 7,3/10, melange 6,3/10 et continu 5,0/10. Trois personnes décrivent cet essai, pas une règle générale.
+
+Le compromis :
+Melange arrive deuxième chez les trois personnes et obtient 6,3/10 en moyenne, un point sous sauts (7,3/10). C'est le choix le plus régulièrement bien placé pour ce petit groupe, mais pas le premier choix de tous : les préférences individuelles restent différentes.
+
+L'ordre des essais :
+Les moyennes PASSAGE, calculées selon l'ordre réellement essayé, baissent de 8,0 au premier passage à 5,6 au deuxième, puis 5,0 au troisième. Chaque configuration apparaît une fois à chaque rang de passage dans cet exemple, ce qui répartit l'ordre; malgré cela, les notes baissent. C'est compatible avec un effet de fatigue, mais trois personnes ne suffisent pas à le prouver. Il faut contrebalancer ou tirer au sort l'ordre sur un groupe plus large et prévoir des pauses.
