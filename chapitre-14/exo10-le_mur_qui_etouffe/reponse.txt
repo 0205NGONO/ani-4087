@@ -1,0 +1,3 @@
+Un rayon : Entre les positions 3 et 4, le rayon passe de bloque a libre. Le volume passe brusquement de 300 a 1000 milliemes et les aigus de 100 a 1000 milliemes, alors qu'une ouverture progressive devrait adoucir ce changement.
+La porte ouverte : A la position 3, le rayon seul reste bloque, mais les trois rayons donnent un seul rayon bloque sur trois : deux rayons passent par la porte ouverte. Trois rayons representent donc la transition sans choisir tout ou rien.
+Loin ou cache : Le module coupe les aigus autant que le volume lorsque la source est cachee. Une source lointaine peut rester claire mais faible, tandis qu'un mur cache aussi les hautes frequences et produit un son sourd.

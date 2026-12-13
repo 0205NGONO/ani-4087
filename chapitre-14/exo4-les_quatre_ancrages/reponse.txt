@@ -1,0 +1,3 @@
+La carte du lieu : Je garderais l'ancrage au monde. Une carte consultee de temps en temps doit rester attachee au lieu pour retrouver les informations au meme endroit, quelles que soient les rotations de la tete.
+Le corps : A l'image 2, seule la tete tourne, mais le panneau du corps reste en (0, -400). Il ne suit donc pas le lacet de la tete, ce qui conserve une ceinture d'outils naturelle en maintenant les objets a portee lorsque la tete tourne.
+La tete : Le panneau est toujours VU parce que son decalage tourne avec la tete, mais il fuit le regard : lorsque l'utilisateur tente de le regarder, le panneau tourne avec lui. Il ne peut donc pas se lire confortablement.

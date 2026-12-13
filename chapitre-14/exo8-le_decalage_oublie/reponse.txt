@@ -1,0 +1,3 @@
+Ce qu'on entend : Aux images 4 a 6, l'auditeur SANS reste fixe par rapport a la tete rendue alors que le visiteur a avance de quatre metres. Le visiteur entend donc la source autour de 3000 a 3000 centimetres, avec un cote qui peut meme s'inverser a l'image 5.
+La correction : La ligne qui pose l'auditeur avec le decalage est : `auditeurAvec = tete + decalage;`.
+Pourquoi personne ne le signale : L'oubli ne produit ni plantage ni message : les deux positions sont des positions valides dans le monde et le moteur audio calcule simplement des gains avec la mauvaise position.
