@@ -1,0 +1,5 @@
+Ce que rend Load : Sans l'exécution, les quatre valeurs réelles ne sont pas consignées ici. Le test affiche le retour de Load, IsValid(), Width() et Height() avant tout accès aux pixels.
+
+Pourquoi rien ne plante : Le chargeur traite l'échec comme un état invalide et le renderer conserve un chemin de repli. Il faut vérifier les valeurs et consulter le journal au lieu de supposer que le fichier existe.
+
+Ce que montre le mur : À vérifier sur la capture réelle mur-absent.png. Le rendu peut afficher le matériau de repli plutôt qu'une texture, ce qui distingue un échec de ressource d'un plantage.

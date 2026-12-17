@@ -1,0 +1,5 @@
+Ce qui a change : À vérifier en lançant la même salle depuis le dossier du projet puis depuis Build; aucune des quatre observations n'a été exécutée ici.
+
+Ce que LocateResource essaie : Le commentaire de NkPath.h décrit la recherche dans le dossier courant, près de l'exécutable, dans les parents de l'exécutable, puis dans les parents du dossier courant. La fonction renvoie une chaîne vide si rien n'est trouvé; chemin.cpp la teste avant Load.
+
+Deja vu avec fopen : Je ne peux pas dire avoir reconnu le piège par expérience dans cette session; les essais réels restent à faire.

@@ -1,0 +1,1 @@
+[2026-12-17 01:22:45.284] [INF] [default] [NkAudioEngineCore.cpp:812 in Initialize] -> [AudioEngine] device reel : 48000 Hz, 2 canaux, 256 frames/callback (mixBuffer=512)

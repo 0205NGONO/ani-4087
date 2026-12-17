@@ -1,0 +1,5 @@
+PNG : 2592600 octets, 2048 x 2048
+JPEG : 422855 octets, 2048 x 2048
+BMP : 12582966 octets, 2048 x 2048
+TGA : 12582956 octets, illisible
+QOI : 3379835 octets, 2048 x 2048

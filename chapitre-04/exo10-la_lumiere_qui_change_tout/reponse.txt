@@ -1,0 +1,8 @@
+Ce que la direction change :
+À intensité égale, le soleil de midi donne un contraste calculé de 3000, le soleil du soir 2785 et la direction salle 2683. Les faces orientées vers la lumière se distinguent davantage des faces qui ne reçoivent que l'ambiante.
+
+Ce que l'intensite change :
+À direction fixe, augmenter l'intensité augmente l'écart entre les faces éclairées et les faces à l'ambiante. La capture intensite.png doit être prise en ne changeant que cette valeur.
+
+Ce que l'ombre change :
+Les ombres donnent des indices de contact et de profondeur, mais peuvent aussi masquer des détails. Les captures direction.png, intensite.png et ombre.png ne sont pas produites ici : elles nécessitent le rendu réel de la salle avec un seul paramètre modifié à la fois.

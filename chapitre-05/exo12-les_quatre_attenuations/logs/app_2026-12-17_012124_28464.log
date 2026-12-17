@@ -1,0 +1,2 @@
+[2026-12-17 01:21:24.087] [INF] [default] [NkAudioEngineCore.cpp:812 in Initialize] -> [AudioEngine] device reel : 48000 Hz, 2 canaux, 256 frames/callback (mixBuffer=512)
+[2026-12-17 01:21:24.239] [WRN] [default] [NkSVGCodec.cpp:2426 in FinirTexte] -> [SVG] <text> saute : aucune source de glyphes fournie. Injectez-en une (NkSVGCodec::SetDefaultGlyphSource) -- NKFont en fournit une avec NkFontGlyphSource.

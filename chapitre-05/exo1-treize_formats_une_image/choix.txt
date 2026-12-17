@@ -1,0 +1,5 @@
+Mon format pour un mur : JPEG, 422855 octets pour 2048 x 2048, contre 2592600 octets en PNG. Il est environ six fois plus léger sur cette photo.
+
+Pourquoi : Les cinq fichiers relus gardent les dimensions 2048 x 2048, sauf le TGA que le moteur ne relit pas. Pour cette texture photographique, le gain de place du JPEG qualité 90 vaut le compromis de compression avec perte; pour des détails fins, je choisirais plutôt le PNG sans perte.
+
+Ce qui m'a surpris : Le TGA occupe 12582956 octets mais reste illisible par le moteur, alors que le QOI se relit en 3379835 octets. La taille sur disque ne garantit donc pas qu'un format sera décodé.

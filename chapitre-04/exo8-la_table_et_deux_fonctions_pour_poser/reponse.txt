@@ -1,0 +1,8 @@
+Lignes avant les fonctions :
+Je n'avais pas de version antérieure de cette salle dans les fichiers fournis; je ne peux donc pas prétendre avoir compté ses lignes avant refactorisation.
+
+Lignes apres :
+poser.cpp centralise la pose au sol et sur table dans deux fonctions réutilisées pour chaque objet. Pour la table d'exemple, les quatre pieds sont calculés dans une boucle au lieu de répéter quatre calculs de centre.
+
+L'erreur que la fonction m'evite :
+Le plateau est centré à H - ep/2, et non à H. Un pied mesure H - ep; son centre est à (H - ep)/2. Un objet posé sur la table a son centre à H + sy/2, tandis qu'au sol il est à sy/2.

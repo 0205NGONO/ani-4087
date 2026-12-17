@@ -1,0 +1,4 @@
+[2026-12-17 01:21:01.211] [INF] [default] [NkFontEmbedded.cpp:20475 in AddToAtlas] -> [NkFontEmbedded] Police 'Inter' chargee : 32px
+
+[2026-12-17 01:21:01.214] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():189 glyphes rasterises, atlas 512x512, 487 points non nuls
+

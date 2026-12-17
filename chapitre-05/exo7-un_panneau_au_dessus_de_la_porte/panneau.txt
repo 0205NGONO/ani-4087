@@ -1,0 +1,8 @@
+atlas : 512 x 512
+image : 72 x 32
+
+Ma police et sa taille : Inter intégrée au moteur, 32 pixels.
+
+A trois metres : À compléter après capture dans la salle.
+
+A cinquante centimetres : À compléter après capture dans la salle.

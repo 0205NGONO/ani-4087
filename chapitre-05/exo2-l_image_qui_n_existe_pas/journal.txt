@@ -1,0 +1,1 @@
+NON CAPTURÉ : le programme et la ligne de logs/app.log doivent être relevés en lançant la salle. Aucun journal n'est inventé.

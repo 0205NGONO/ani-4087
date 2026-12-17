@@ -1,0 +1,4 @@
+[2026-12-17 01:46:13.921] [INF] [default] [NkAudioBackends.cpp:325 in Initialize] -> [WASAPI] Format negocie : 48000 Hz, 2 canaux, Float32
+[2026-12-17 01:46:14.289] [INF] [default] [NkAudioBackends.cpp:343 in Initialize] -> [WASAPI] Buffer effectif : 1056 frames
+[2026-12-17 01:46:14.289] [INF] [default] [NkAudioBackends.cpp:370 in Initialize] -> [WASAPI] Initialize OK
+[2026-12-17 01:46:14.289] [INF] [default] [NkAudioEngineCore.cpp:812 in Initialize] -> [AudioEngine] device reel : 48000 Hz, 2 canaux, 1056 frames/callback (mixBuffer=2112)

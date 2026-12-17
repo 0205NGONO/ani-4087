@@ -1,0 +1,5 @@
+Ma texture : Une photo dédiée n'a pas été fournie; le programme attend murs/beton-personnel.jpg. Les photos du projet n'ont pas été réutilisées.
+
+Ce que le mur a gagne : À décrire après comparaison des captures avant.png et apres.png du même point de vue. Les images ne sont pas simulées.
+
+Ce qui m'a bloque : Il manque la photo d'exercice et l'exécution qui produit la ligne du journal ainsi que les deux captures.

@@ -1,0 +1,9 @@
+Position 1 : Écoute au casque non réalisée; aucune description n'est inventée.
+
+Position 2 : Écoute au casque non réalisée; aucune description n'est inventée.
+
+Position 3 : Écoute au casque non réalisée; aucune description n'est inventée.
+
+Sans positional : Écoute de comparaison non réalisée.
+
+Ce que les mesures montrent : RenderToBuffer donne un signal presque mono sans positional (environ 0,040 par oreille aux trois positions). Avec positional, gauche/droite devient asymétrique à gauche et à droite, tandis que la position devant reste presque équilibrée. Les écoutes au casque restent à faire pour confronter la perception à ces niveaux.

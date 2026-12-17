@@ -1,0 +1,8 @@
+Mes deux medianes :
+Les médianes de l'entrée d'exemple sont 904 ms (tout) et 614 ms (salle), soit un écart de 290 ms. Les vingt démarrages de la salle ne sont pas mesurés dans cette session.
+
+L'ecart est-il significatif :
+L'exemple montre un écart important, mais la significativité des mesures de la salle doit être jugée sur les vingt durées et leur dispersion, pas sur les données fournies par l'énoncé.
+
+Pourquoi la mediane et pas la moyenne :
+Le premier démarrage charge les ressources depuis le disque et peut être beaucoup plus lent. La médiane des dix essais résiste mieux à cet essai extrême que la moyenne.

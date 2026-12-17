@@ -1,0 +1,5 @@
+Ce que la comparaison montre : NK_NEAREST diffère du bilinéaire sur 30681 pixels sur 65536; NK_BILINEAR, NK_BICUBIC et NK_LANCZOS3 ont 0 pixel de différence entre eux. Le commentaire de NkImage::BlitRegion indique que les deux derniers retombent actuellement sur le bilinéaire.
+
+L'ecart de temps que j'accepte : J'accepte environ 779 us de plus que NK_NEAREST pour le bilinéaire (1061.75 - 282.965 us), lors de la préparation de la texture. Ce surcoût ne serait pas acceptable à chaque image.
+
+Dans quel contexte : Pour préparer une texture avant le rendu, le bilinéaire offre ici une meilleure image que le plus proche voisin pour moins d'une milliseconde supplémentaire. Il faut éviter le redimensionnement dans la boucle d'image et préparer les textures à l'avance.

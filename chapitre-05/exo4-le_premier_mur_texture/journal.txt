@@ -1,0 +1,1 @@
+NON CAPTURÉ : la ligne de chargement et ses dimensions doivent être copiées depuis logs/app.log après ajout d'une photo dédiée et lancement réel.

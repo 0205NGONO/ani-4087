@@ -1,0 +1,7 @@
+Avec CaptureMouse seul : CaptureMouse(true) redirige les événements souris vers la fenêtre (SetCapture sous Windows), mais ne confine pas physiquement le curseur. Le confinement vient de l'appel distinct ClipMouseToClient(true).
+
+Ce qui le retient : ClipMouseToClient(true) applique ClipCursor au rectangle client. Pendant l'essai, le pointeur ne pouvait donc pas atteindre la croix de fermeture située dans la barre de titre.
+
+Deux appuis de suite : F1 a été pressée deux fois, puis Échap une fois. Le programme ignore le second F1 tant que la capture est active; un seul ShowMouse(false) est donc compensé par ShowMouse(true), conformément au compteur de visibilité décrit par ShowMouse.
+
+Fermeture sans relâcher : le clic sur la croix n'a pas fermé la fenêtre car le pointeur était confiné à la zone cliente. Alt+F4 a fermé la fenêtre sans Échap; le nettoyage de sortie appelle alors CaptureMouse(false), ClipMouseToClient(false) et ShowMouse(true).

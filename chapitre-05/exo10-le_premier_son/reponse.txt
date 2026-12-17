@@ -1,0 +1,5 @@
+Lignes de mon premier son : le programme compte 29 lignes, de l'appel à Initialize ligne 15 à Shutdown ligne 43 inclus.
+
+Latence calculee et annoncee : 256 / 48 000 s = 5,333 ms pour le tampon demandé; le moteur annonce 22 ms, soit 4,125 fois cette durée. Une image à 60 Hz dure 16,667 ms, donc la latence annoncée dépasse aussi une période d'image. Le journal WASAPI indique toutefois 1056 trames par callback effectif.
+
+Pourquoi pas dans la boucle de rendu : le son est démarré une fois au lancement et le moteur est fermé après sa lecture; le mixage et l'attente audio ne doivent pas bloquer la boucle de rendu.

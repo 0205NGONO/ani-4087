@@ -1,0 +1,5 @@
+La loi physique : INVERSE correspond à la décroissance d'une source ponctuelle. Avec rolloff 1, le gain mesuré vaut 0,500 à 2 m, 0,250 à 4 m et 0,125 à 8 m, soit une division par deux à chaque doublement de distance au-delà de minDistance.
+
+Ce que change rolloff : À 8 m, INVERSE passe de 0,125 à 0,067, LINEAR de 0,930 à 0,859 et EXPONENTIAL de 0,125 à 0,016 quand rolloff passe de 1 à 2. NONE reste proche de 1. Les mesures montrent donc que le paramètre agit différemment selon le modèle.
+
+Pour la porte du couloir : Je retiens INVERSE, le modèle physiquement adapté à une source ponctuelle; à 4 m son gain mesuré est 0,250 avec rolloff 1. L'écoute comparative au casque demandée par le sujet reste à faire.

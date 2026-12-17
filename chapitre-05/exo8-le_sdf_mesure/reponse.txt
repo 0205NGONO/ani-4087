@@ -1,0 +1,5 @@
+A trois metres : À décrire après comparaison des captures réelles ordinaire-3m.png et sdf-3m.png.
+
+A cinquante centimetres : À décrire après comparaison des captures réelles ordinaire-50cm.png et sdf-50cm.png.
+
+Ma conclusion : Les atlas ordinaires et SDF à 32 pixels mesurent tous deux 512 x 512, soit 262 144 pixels chacun. L'atlas ordinaire à 128 pixels mesure 2048 x 2048, soit seize fois plus de pixels et environ seize fois plus de mémoire à un octet par pixel. Les images du panneau sont agrandies huit fois, donc leur surface contient 64 fois plus de pixels que la même image à l'échelle de l'atlas. Les captures restent nécessaires pour comparer la netteté réelle.

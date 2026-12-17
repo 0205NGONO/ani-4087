@@ -41,7 +41,7 @@ int nkmain(const NkEntryState &) {
                 window.CaptureMouse(false);
                 window.ClipMouseToClient(false);
                 captured = false;
-            } else if (key->GetKey() == NkKey::NK_F1) {
+            } else if (key->GetKey() == NkKey::NK_F1 && !captured) {
                 window.ShowMouse(false);
                 window.CaptureMouse(true);
                 window.ClipMouseToClient(true);

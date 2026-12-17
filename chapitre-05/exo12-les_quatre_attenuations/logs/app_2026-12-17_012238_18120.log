@@ -1,0 +1,5 @@
+[2026-12-17 01:22:38.075] [INF] [default] [NkAudioEngineCore.cpp:812 in Initialize] -> [AudioEngine] device reel : 48000 Hz, 2 canaux, 256 frames/callback (mixBuffer=512)
+[2026-12-17 01:22:38.226] [INF] [default] [NkFontEmbedded.cpp:20475 in AddToAtlas] -> [NkFontEmbedded] Police 'Inter' chargee : 18px
+
+[2026-12-17 01:22:38.227] [INF] [default] [NkFontAtlas.cpp:621 in Build] -> [NkFontAtlas] Build():189 glyphes rasterises, atlas 512x512, 180 points non nuls
+

@@ -1,0 +1,1 @@
+NON MESURÉ — exécuter dix démarrages de chaque configuration (ALL et RENDER3D|SHADOW) sur la salle, puis remplacer ce fichier par les vingt lignes réelles au format demandé. Les temps d'exemple du sujet ne sont pas des mesures de cette machine.
