@@ -1,23 +1,24 @@
 serie programme :
-image 1 : dt = 13.888889 ms, vitesse = (0.000000, 30.000000, 0.000000) deg/s
-image 2 : dt = 13.888889 ms, vitesse = (0.000000, 30.000000, 0.000000) deg/s
-image 3 : dt = 13.888889 ms, vitesse = (0.000000, 30.000000, 0.000000) deg/s
-image 4 : dt = 13.888889 ms, vitesse = (0.000000, 30.000000, 0.000000) deg/s
-image 5 : dt = 13.888889 ms, vitesse = (0.000000, 30.000000, 0.000000) deg/s
-image 6 : dt = 13.888889 ms, vitesse = (0.000000, 30.000000, 0.000000) deg/s
-image 7 : dt = 13.888889 ms, vitesse = (0.000000, 30.000000, 0.000000) deg/s
-image 8 : dt = 13.888889 ms, vitesse = (0.000000, 30.000000, 0.000000) deg/s
-image 9 : dt = 13.888889 ms, vitesse = (0.000000, 30.000000, 0.000000) deg/s
-image 10 : dt = 13.888889 ms, vitesse = (0.000000, 30.000000, 0.000000) deg/s
-image 11 : dt = 13.888889 ms, vitesse = (0.000000, 30.000000, 0.000000) deg/s
-image 12 : dt = 13.888889 ms, vitesse = (0.000000, 30.000000, 0.000000) deg/s
-image 13 : dt = 13.888889 ms, vitesse = (0.000000, 30.000000, 0.000000) deg/s
-image 14 : dt = 13.888889 ms, vitesse = (0.000000, 30.000000, 0.000000) deg/s
-image 15 : dt = 13.888889 ms, vitesse = (0.000000, 30.000000, 0.000000) deg/s
-image 16 : dt = 13.888889 ms, vitesse = (0.000000, 30.000000, 0.000000) deg/s
-image 17 : dt = 13.888889 ms, vitesse = (0.000000, 30.000000, 0.000000) deg/s
-image 18 : dt = 13.888889 ms, vitesse = (0.000000, 30.000000, 0.000000) deg/s
-image 19 : dt = 13.888889 ms, vitesse = (0.000000, 30.000000, 0.000000) deg/s
-image 20 : dt = 13.888889 ms, vitesse = (0.000000, 30.000000, 0.000000) deg/s
+image 1 : dt = 15.862601 ms, vitesse = (0.000000, 30.001210, 0.000000) deg/s
+image 2 : dt = 4.001600 ms, vitesse = (0.000000, 29.998140, 0.000000) deg/s
+image 3 : dt = 3.405700 ms, vitesse = (0.000000, 29.998519, 0.000000) deg/s
+image 4 : dt = 2.619600 ms, vitesse = (0.000000, 30.003966, 0.000000) deg/s
+image 5 : dt = 7.522300 ms, vitesse = (0.000000, 29.999605, 0.000000) deg/s
+image 6 : dt = 20.804500 ms, vitesse = (0.000000, 29.999096, 0.000000) deg/s
+image 7 : dt = 16.384000 ms, vitesse = (0.000000, 30.000701, 0.000000) deg/s
+image 8 : dt = 18.083300 ms, vitesse = (0.000000, 29.999212, 0.000000) deg/s
+image 9 : dt = 16.615899 ms, vitesse = (0.000000, 30.000257, 0.000000) deg/s
+image 10 : dt = 16.210699 ms, vitesse = (0.000000, 30.000571, 0.000000) deg/s
+image 11 : dt = 15.983099 ms, vitesse = (0.000000, 30.000018, 0.000000) deg/s
+image 12 : dt = 16.422199 ms, vitesse = (0.000000, 29.999956, 0.000000) deg/s
+image 13 : dt = 33.559900 ms, vitesse = (0.000000, 29.999495, 0.000000) deg/s
+image 14 : dt = 16.669000 ms, vitesse = (0.000000, 29.999345, 0.000000) deg/s
+image 15 : dt = 16.458100 ms, vitesse = (0.000000, 30.000506, 0.000000) deg/s
+image 16 : dt = 16.625101 ms, vitesse = (0.000000, 29.999881, 0.000000) deg/s
+image 17 : dt = 19.106399 ms, vitesse = (0.000000, 29.999543, 0.000000) deg/s
+image 18 : dt = 14.194500 ms, vitesse = (0.000000, 29.999772, 0.000000) deg/s
+image 19 : dt = 16.341999 ms, vitesse = (0.000000, 30.000277, 0.000000) deg/s
+image 20 : dt = 16.959701 ms, vitesse = (0.000000, 29.999823, 0.000000) deg/s
 
-serie souris : 20 lignes à relever pendant une rotation réelle à la souris
+serie souris :
+à relever avec MASALLE_MODE=vitesse, sans MASALLE_TOUR

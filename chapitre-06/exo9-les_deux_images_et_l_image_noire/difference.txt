@@ -1,0 +1,2 @@
+deux yeux : 59143 pixels sur 460800, ecart max 98
+vue oubliee : 0 pixels sur 460800, ecart max 0

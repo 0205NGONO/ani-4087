@@ -1,5 +1,5 @@
-La série programmée : la vitesse angulaire attendue est de 30 deg/s autour de Y ; exécuter le programme et vérifier les vingt valeurs.
+La série programmée : les vingt mesures réelles sont proches de 30 deg/s autour de Y (de 29.998140 à 30.003966 deg/s). Le pas de temps varie de 2.619600 à 33.559900 ms ; le calcul avec deux poses horodatées compense cette variation.
 
-La série à la souris : à compléter après le relevé des vingt images.
+La série à la souris : à relever en maintenant le bouton droit et en tournant à vitesse aussi constante que possible ; les vingt lignes ne sont pas encore mesurées.
 
-D'où vient le bruit : la souris apporte des deltas irréguliers et l’intervalle entre deux images varie. Une différence de poses divisée par un dt variable transforme ces deux variations en bruit de vitesse.
+D'où vient le bruit : la souris apporte des deltas irréguliers ; le pas de temps entre images varie également. Comparer les deux séries permettra de distinguer le bruit du geste de celui de l'intervalle de rendu.

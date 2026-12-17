@@ -167,7 +167,8 @@ bool CompareImages(const char *leftPath, const char *rightPath,
         return false;
     }
 
-    NkImage difference = NkImage::Create(kEyeWidth, kEyeHeight, 4);
+    NkImage difference = NkImage::Create(
+        kEyeWidth, kEyeHeight, static_cast<int32>(4), static_cast<uint32>(0));
     if (!difference.IsValid()) {
         std::fprintf(stderr, "Impossible de creer l'image difference\n");
         return false;

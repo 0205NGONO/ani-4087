@@ -1,7 +1,5 @@
-Ce qui differe le plus :
+Ce qui differe le plus : Les differences les plus lumineuses suivent le bord vertical droit de la fenetre et son contour. Le code compte 59143 pixels differents sur 460800, avec un ecart maximal de 98.
 
-Pourquoi la :
-Le décalage latéral des caméras crée une parallaxe; la différence dépend de la profondeur et se concentre aux contours des objets proches.
+Pourquoi la : Les deux cameras sont separees de 6,3 cm. La fenetre et ses bords sont a des profondeurs differentes du mur; leur projection se decale donc entre les yeux et cree la parallaxe visible dans difference.png.
 
-Ce que prouve le noir :
-Une différence noire indique que les images comparées sont identiques à la tolérance près. La vue oubliée doit être identique lorsque les deux caméras sont confondues, mais le noir ne prouve pas à lui seul que la scène a été rendue : deux captures uniformes seraient également noires.
+Ce que prouve le noir : difference-vue-oubliee.png est noire et le rapport compte 0 pixel different, car les deux cameras ont ete placees au meme point. Cela prouve l'egalite des captures dans ce cas, pas a lui seul que la scene a ete rendue; les deux images des yeux montrent ici les details de la salle.
