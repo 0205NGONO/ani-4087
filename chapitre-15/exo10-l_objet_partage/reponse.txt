@@ -1,0 +1,5 @@
+La course : Les deux personnes saisissent à l'instant 0, mais la personne 1 obtient l'objet. Sa latence est de 5 ms contre 30 ms pour la personne 2 : sa demande PRENDRE arrive chez l'hôte à 5 ms, avant celle de la personne 2 à 30 ms. C'est la latence, donc l'ordre d'arrivée, qui décide, pas l'ordre d'envoi.
+
+L'arbitre : Sans arbitre, chaque personne déciderait seule dès sa saisie et croirait avoir gagné : les deux seraient propriétaires en même temps. Elles pourraient alors déplacer l'objet dans deux directions différentes et leurs copies divergeraient. L'hôte unique tranche dans l'ordre d'arrivée et garantit qu'il n'y a qu'un propriétaire à la fois.
+
+L'injustice : La personne 1 envoie PRENDRE à 200 ms, au même instant où la personne 2 envoie LACHER. Mais à cause des latences, la demande de la 1 arrive à 205 ms tandis que le lâcher de la 2 n'arrive qu'à 230 ms. À 205 ms, l'objet appartient encore à la personne 2 : le lâcher est encore en route, donc la demande est refusée.
