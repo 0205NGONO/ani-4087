@@ -1,0 +1,7 @@
+Date de creation : La cle definitive a ete creee le 29 decembre 2026.
+
+Empreinte : L'empreinte SHA-256 de la cle est 38:4F:B9:78:3B:DF:66:0A:4E:45:16:39:82:CC:2D:78:C7:3A:44:D6:51:EF:4A:53:FC:68:C7:13:08:97:2B:1E.
+
+Les trois copies : La premiere copie est dans le dossier des cles de la machine de travail, hors du depot : D:/Teguis/Devoir_Teguis/cles/ma-cle.jks. La deuxieme copie est dans un autre dossier de la machine : C:/Users/DELL/cles/ma-cle.jks. La troisieme copie est dans le dossier OneDrive synchronise hors de la machine : C:/Users/DELL/OneDrive/cles/ma-cle.jks.
+
+Le mot de passe : Le mot de passe est range dans un gestionnaire de mots de passe sur la machine de travail, separe de la cle et hors du depot. Il n'est ecrit nulle part dans le rendu.
